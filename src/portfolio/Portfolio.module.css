@@ -1,0 +1,34 @@
+.textH{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 40px;
+    color: var(--headerFooter-color);
+    font-family: var(--Montserrat-font);
+}
+
+
+.portfolioItem {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(26, 188, 156, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 64px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.portfolioItem:hover .overlay {
+    opacity: 1;
+}

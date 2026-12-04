@@ -1,0 +1,27 @@
+.aboutBgColor {
+    background-color: var(--green-color);
+}
+
+.textH {
+    font-family: var(--Montserrat-font);
+    margin-bottom: 40px;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 40px;
+
+}
+
+.textP {
+    font-family: var(--Lato-font);
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 400;
+  
+}
+
+.downloadBtn {
+    padding: 16px 28px;
+    font-size: 20px;
+    border: 2px solid white;
+    border-radius: 8px;
+}

@@ -1,0 +1,45 @@
+.textH {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  line-height: 40px;
+  font-family: var(--Montserrat-font);
+}
+
+.formInput {
+  border: none;
+  border-bottom: 1px solid #ced4da;
+  border-radius: 0;
+  font-size: 24px;
+}
+
+.formInput:focus {
+  box-shadow: none;
+  border-bottom-color: var(--green-color);
+}
+
+.formInput:global(.form-control) {
+  height: 80px;
+}
+
+.formInput + label {
+  color: #6c757d;
+  font-size: 24px;
+}
+
+.message:global(.form-control) {
+  height: 150px;
+}
+
+.sendBtn {
+  background-color: var(--green-color);
+  color: white;
+  padding: 16px 24px;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
+.sendBtn:hover {
+  background-color: #159a80;
+  color: white;
+}

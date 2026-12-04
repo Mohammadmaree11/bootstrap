@@ -1,0 +1,42 @@
+.BodyFooter {
+  background-color: #2c3e50;
+  color: white;
+  padding: 70px 0;
+}
+
+.title {
+  font-family: var(--Montserrat-font);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.description {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.socialIcon {
+  width: 48px;
+  height: 48px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.socialIcon:hover {
+  background-color: white;
+  color: #2c3e50;
+}
+
+
+.aboutLink:hover {
+  color: #159a80;
+}

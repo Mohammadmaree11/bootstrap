@@ -1,0 +1,44 @@
+
+.navbarBgColor{
+    background-color: var(--headerFooter-color);
+}
+.navbarLogo{
+    font-family: var(--Montserrat-font);
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+.navLink{
+    font-family: var(--Montserrat-font);
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 25px;
+}
+
+.navLink:hover{
+    color: var(--green-color) !important;
+}
+
+.toggler {
+  background-color: var(--green-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 15px 18px;
+  font-family: var(--Montserrat-font);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.togglerIcon {
+  width: 16px;
+  height: 16px;
+  margin-left: 4px;
+
+}
+
+.toggler:focus {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5);
+}
+
